@@ -6,3 +6,9 @@
 
 A Node 22 program (`main.ts`, plain JavaScript, no dependencies) that writes
 the lines of a text file in reverse order, byte for byte.
+
+## Usage
+
+- `node main.ts <file>` writes the reversed lines to standard output.
+- With no argument (the grader mode), it reads the single `/input/<id>.in`
+  file and writes `/output/<id>.out`.
