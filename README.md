@@ -12,3 +12,11 @@ the lines of a text file in reverse order, byte for byte.
 - `node main.ts <file>` writes the reversed lines to standard output.
 - With no argument (the grader mode), it reads the single `/input/<id>.in`
   file and writes `/output/<id>.out`.
+
+## Byte rules
+
+Only LF (0x0A) separates lines. CR, BOM, NUL, control characters and all
+Unicode are preserved exactly as bytes — the program never decodes text.
+An empty input produces an empty output file; a trailing LF ends the last
+line; a last line without LF gains one in the output; every output line
+ends with exactly one LF.
